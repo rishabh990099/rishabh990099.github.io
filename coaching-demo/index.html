@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saral Classes (sample website)</title>
+<meta name="description" content="Sample coaching centre website with batch finder, fees and demo class booking.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Mukta:wght@400;500;700&display=swap" rel="stylesheet">
+<script>if(!matchMedia('(prefers-reduced-motion:reduce)').matches)document.documentElement.classList.add('js')</script>
+<style>
+:root{--e:cubic-bezier(.16,1,.3,1);--board:#174236;--deep:#0e2c24;--chalk:#f7f8f2;--mari:#ffb21a;--ink:#19241f;--line:#cdd6cc}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font:400 18px/1.6 Mukta,Arial,sans-serif;color:var(--ink);background:var(--chalk)}
+h1,h2,h3,.logo{font-family:"Baloo 2",Arial,sans-serif;line-height:1.12}
+h2{font-size:clamp(32px,5vw,46px);margin-bottom:12px}
+.w{max-width:1080px;margin:auto;padding:0 20px}
+section{padding:72px 0}
+.demo{background:var(--mari);text-align:center;padding:7px 16px;font-weight:500;font-size:16px}
+header{background:var(--chalk);position:sticky;top:0;z-index:5;border-bottom:1px solid var(--line)}
+header .w{display:flex;justify-content:space-between;align-items:center;min-height:66px;gap:14px}
+.logo{font-size:26px;font-weight:700;color:var(--board);text-decoration:none}
+nav{display:flex;gap:24px}nav a{color:var(--ink);text-decoration:none;padding:9px 0}nav a:hover{text-decoration:underline}
+.btn{display:inline-block;background:var(--mari);color:var(--ink);font:700 18px Mukta,Arial,sans-serif;border:0;border-radius:8px;padding:12px 22px;text-decoration:none;cursor:pointer}
+.btn:hover{background:#ffc654}
+:focus-visible{outline:3px solid #d97b00;outline-offset:3px}
+.hero{background:var(--board);color:var(--chalk);border-bottom:14px solid #b98a55}
+.hero .w{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center;padding-top:64px;padding-bottom:64px}
+.hero h1{font-size:clamp(42px,7vw,72px);font-weight:700}
+.hero p{font-size:20px;margin:16px 0 26px;max-width:30em}
+.hero svg{width:100%;height:auto}
+.pick{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0}
+.pick button{font:500 18px Mukta,Arial,sans-serif;padding:10px 18px;border:2px solid var(--board);border-radius:8px;background:transparent;color:var(--board);cursor:pointer}
+.pick button[aria-pressed=true]{background:var(--board);color:#fff}
+.batch{display:grid;grid-template-columns:1.4fr 1.4fr 1fr auto;gap:16px;align-items:center;padding:20px 0;border-top:1px solid var(--line)}
+.batch h3{font-size:23px}
+.batch .btn{padding:9px 16px}
+.how{background:#fff}
+.how .g{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-top:26px}
+.how h3{font-size:24px;margin-bottom:6px}
+.book{background:var(--deep);color:var(--chalk)}
+.book .w{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+label{display:block;font-weight:500;margin-bottom:14px}
+input,select{display:block;width:100%;margin-top:4px;font:inherit;padding:11px 12px;border:0;border-radius:8px;background:#fff;color:var(--ink)}
+dialog{margin:auto;border:0;border-radius:12px;padding:28px;max-width:440px;width:calc(100% - 32px)}
+dialog::backdrop{background:#0e2c24cc}
+dialog h3{font-size:26px;margin-bottom:8px}dialog p{white-space:pre-line;margin-bottom:18px}
+footer{padding:26px 0;font-size:16px}
+.demo a{color:inherit;display:inline-block;padding:4px}.btn,.pick button{transition:transform .12s,background .2s}.btn:active,.pick button:active{transform:scale(.97)}.batch .btn{min-height:44px}.err{color:#ffd0c7;font-size:16px;font-weight:500;display:block}[aria-invalid=true]{box-shadow:0 0 0 3px #ff8a75}@view-transition{navigation:auto}
+.js [data-r]{opacity:0;transform:translateY(38px)}.js [data-r=wipe]{opacity:1;transform:none}.js [data-r=wipe]>*{clip-path:inset(100% 0 0 0)}.js [data-r=wipe].in>*{clip-path:inset(0);transition:clip-path 1.1s var(--e) var(--d,0s)}
+.js [data-r].in{opacity:1;transform:none;transition:opacity .7s var(--e),transform .8s var(--e);transition-delay:var(--d,0s)}
+.ln{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.16em;margin-bottom:-.16em}.ln>span{display:inline-block}
+.js .ln>span{animation:up .9s var(--e) both;animation-delay:calc(var(--i)*.09s + .1s)}@keyframes up{from{transform:translateY(115%)}}.ul{position:relative;white-space:nowrap}.ul svg{position:absolute;left:0;bottom:.1em;width:100%;height:.16em;overflow:visible}.ul path{stroke-dasharray:1;animation:draw .8s ease-out 1.5s both}
+.eq{animation:show .7s ease-out both}.e1{animation-delay:1.7s}.e2{animation-delay:2.1s}.e3{animation-delay:2.5s}
+.room{position:relative;height:min(70vh,560px);overflow:hidden;background:var(--deep)}.room img,.pair img{width:100%;height:100%;object-fit:cover;display:block}.room::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(14,44,36,.88),rgba(14,44,36,.05) 70%)}.room h2{position:absolute;z-index:1;left:0;right:0;bottom:36px;color:#fff;margin:auto;font-size:clamp(34px,6vw,64px)}
+.pair{display:grid;grid-template-columns:1.5fr 1fr;gap:18px;margin-top:52px}.pair div{background:#cfe0d3;height:320px;overflow:hidden;border-radius:12px}.draw{stroke-dasharray:1;animation:draw 1s ease-out both}.sq{animation:show .5s ease-out both}.s1{animation-delay:.8s}.s2{animation-delay:1s}.s3{animation-delay:1.2s}@keyframes draw{from{stroke-dashoffset:1}}@keyframes show{from{opacity:0}}.batch{animation:in .28s cubic-bezier(.2,.8,.2,1)}@keyframes in{from{opacity:.3;transform:translateY(8px)}}
+@media(max-width:760px){html{scroll-padding-top:120px}header .w{flex-wrap:wrap;gap:0 14px;padding-top:8px}nav{order:3;width:100%;justify-content:space-between}header .logo{font-size:22px;white-space:nowrap}header .btn{font-size:16px;padding:9px 14px;white-space:nowrap}.hero .w,.how .g,.book .w{grid-template-columns:1fr}.hero .w{padding-top:44px;padding-bottom:44px}.batch{grid-template-columns:1fr;gap:4px}.batch .btn{justify-self:start;margin-top:8px}section{padding:52px 0}.pair div{height:200px}.room{height:380px}}
+@media(max-width:380px){header .logo{font-size:19px}header .btn{font-size:14px;padding:8px 10px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="demo">Sample website. Saral Classes is not a real business. <a href="../index.html">Back to Rishabh's portfolio</a></div>
+<header><div class="w"><a class="logo" href="#top">Saral Classes</a><nav><a href="#batches">Batches and fees</a><a href="#how">How we teach</a></nav><a class="btn" href="#book">Free demo class</a></div></header>
+<main id="top">
+<div class="hero"><div class="w"><div><h1><span class="ln"><span style="--i:0">Maths</span></span> <span class="ln"><span style="--i:1">and</span></span> <span class="ln"><span style="--i:2">science,</span></span> <span class="ln"><span style="--i:3">made</span></span> <span class="ul">simple.<svg viewBox="0 0 200 14" preserveAspectRatio="none" fill="none" stroke="#ffb21a" stroke-width="5" stroke-linecap="round" aria-hidden="true"><path pathLength="1" d="M4 9C50 3 90 12 130 6s50 0 66 2"/></svg></span></h1><p>Small batches for Class 6 to 12. Come to one class free, then decide.</p><a class="btn" href="#book">Book a free demo class</a></div>
+<svg viewBox="0 -30 400 400" fill="none" stroke="#f7f8f2" stroke-width="3" stroke-linecap="round" role="img" aria-label="Chalk drawing of a right triangle proving Pythagoras' theorem"><path class="draw" pathLength="1" d="M120 230V110l160 120z"/><path d="M120 212h18v18"/><path class="sq s1" d="M120 110H24v120h96" stroke-dasharray="7 9"/><path class="sq s2" d="M120 230v76h160v-76" stroke-dasharray="7 9"/><path class="sq s3" d="M280 230 376 102 216-18 120 110" stroke="#ffb21a" stroke-dasharray="7 9"/><g fill="#f7f8f2" stroke="none" font-family="'Baloo 2',Arial" font-size="30"><text x="58" y="180">a²</text><text x="186" y="280">b²</text><text x="236" y="116" fill="#ffb21a">c²</text><g font-size="40"><text class="eq e1" x="96" y="356">a²</text><text class="eq e2" x="142" y="356">+ b²</text><text class="eq e3" x="222" y="356" fill="#ffb21a">= c²</text></g></g></svg></div></div>
+<section id="batches"><div class="w"><h2>Find your batch</h2><p>Choose a class to see timings and monthly fees.</p><div class="pick" id="pick"></div><div id="list" aria-live="polite"></div></div></section>
+<div class="room" data-r="wipe"><img data-p="14" loading="lazy" alt="Teacher and students working in a classroom" src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=1800&q=72&auto=format&fit=crop"><h2 class="w">Every question gets an answer.</h2></div>
+<section id="how" class="how"><div class="w"><h2 data-r>How we teach</h2><div class="g"><div data-r><h3>Up to 15 students</h3><p>Every student gets time to ask questions in class.</p></div><div data-r style="--d:.12s"><h3>A test every Saturday</h3><p>Short tests show which chapter needs more work.</p></div><div data-r style="--d:.24s"><h3>Monthly parent update</h3><p>Parents get attendance and marks on WhatsApp.</p></div></div><div class="pair"><div data-r="wipe"><img data-p="14" loading="lazy" alt="Student writing notes by hand" src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=1100&q=70&auto=format&fit=crop"></div><div data-r="wipe" style="--d:.15s"><img data-p="14" loading="lazy" alt="Open textbooks on a desk" src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=800&q=70&auto=format&fit=crop"></div></div></div></section>
+<section id="book" class="book"><div class="w"><div><h2 data-r>Try one class free</h2><p>Fill in the form. The centre gets it on WhatsApp and replies with a day and time.</p></div><form id="f" novalidate><label>Student's name<input id="n" autocomplete="off" required aria-describedby="ne"><span class="err" id="ne" role="alert"></span></label><label>Class<select id="c"><option>Class 6 to 8</option><option>Class 9 and 10</option><option>Class 11 and 12</option></select></label><button class="btn">Send on WhatsApp</button></form></div></section>
+</main>
+<footer><div class="w">Saral Classes is a sample made by Rishabh to show what a coaching website can do. Fees and timings are examples. Photos are stock images from Unsplash.</div></footer>
+<dialog id="d"><h3 id="dt"></h3><p id="dp"></p><button class="btn" id="dc">Close</button></dialog>
+<script>
+const $=i=>document.getElementById(i);
+const data={'Class 6 to 8':[['Maths and Science','Mon to Fri, 4:00 to 5:30 pm','₹1,500 a month'],['English','Tue and Thu, 5:45 to 6:45 pm','₹800 a month']],'Class 9 and 10':[['Maths','Mon, Wed, Fri, 5:00 to 6:30 pm','₹1,800 a month'],['Science','Tue, Thu, Sat, 5:00 to 6:30 pm','₹1,800 a month']],'Class 11 and 12':[['Physics','Mon, Wed, Fri, 6:45 to 8:15 pm','₹2,500 a month'],['Maths','Tue, Thu, Sat, 6:45 to 8:15 pm','₹2,500 a month']]};
+function show(t,p){$('dt').textContent=t;$('dp').textContent=p;$('d').showModal()}
+$('dc').onclick=()=>$('d').close();
+function draw(k){[...$('pick').children].forEach(b=>b.setAttribute('aria-pressed',b.textContent===k));$('c').value=k;$('list').innerHTML=data[k].map(r=>`<div class="batch"><h3>${r[0]}</h3><span>${r[1]}</span><strong>${r[2]}</strong><button class="btn" data-x="${k}, ${r[0]}, ${r[2]}">Pay fees</button></div>`).join('')}
+Object.keys(data).forEach(k=>{const b=document.createElement('button');b.textContent=k;b.onclick=()=>draw(k);$('pick').append(b)});
+draw('Class 9 and 10');
+$('list').onclick=e=>{const b=e.target.closest('[data-x]');if(b)show('Payment opens here',b.dataset.x+'\n\nOn a real site, this opens the centre\'s own payment page for UPI or cards. This sample takes no money.')};
+function chk(){const ok=$('n').value.trim()!=='';$('ne').textContent=ok?'':'Enter the student\'s name.';ok?$('n').removeAttribute('aria-invalid'):$('n').setAttribute('aria-invalid','true');return ok}
+$('n').oninput=()=>{if($('n').hasAttribute('aria-invalid'))chk()};
+$('f').onsubmit=e=>{e.preventDefault();if(!chk()){$('n').focus();return}show('WhatsApp opens here','The centre would receive:\n"Hi, I want a free demo class for '+$('n').value.trim()+', '+$('c').value+'."\n\nThis sample sends nothing.')};
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('[data-r]').forEach(e=>io.observe(e));
+const frames=[];let busy=false;
+function onFrame(f){if(!calm)frames.push(f)}
+function run(){busy=false;frames.forEach(f=>f())}
+function ask(){if(!busy){busy=true;requestAnimationFrame(run)}}
+addEventListener('scroll',ask,{passive:true});addEventListener('resize',ask);
+function through(el){const r=el.getBoundingClientRect();return Math.min(1,Math.max(0,(innerHeight-r.top)/(innerHeight+r.height)))}
+document.querySelectorAll('[data-p]').forEach(img=>onFrame(()=>{img.style.transform='translateY('+((through(img.parentElement)-.5)*img.dataset.p)+'%) scale(1.16)'}));ask();
+</script>
+</body>
+</html>
